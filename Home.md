@@ -29,7 +29,29 @@ Every Controller object can be used by itself or alongside other Controller type
 ```php
 use EeObjects\Controllers\Extension;
 
-class Ee_objects_ext extends Extension
+class Your_addon_ext extends Extension
+{
+    protected $route_namespace = 'Namespace\For\Your\Controllers';
+}
+```
+
+#### Control Panel
+
+```php
+use EeObjects\Controllers\Cp;
+
+class Your_addon_mcp extends Cp
+{
+    protected $route_namespace = 'Namespace\For\Your\Controllers';
+}
+```
+
+#### Module (Template Tags / Actions)
+
+```php
+use EeObjects\Controllers\Module;
+
+class Your_addon extends Module
 {
     protected $route_namespace = 'Namespace\For\Your\Controllers';
 }
