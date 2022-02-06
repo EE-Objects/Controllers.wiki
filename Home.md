@@ -17,5 +17,3 @@ Add `ee-objects/controllers` as a requirement to your `composer.json`:
 ```bash
 $ composer require ee-objects/controllers
 ```
-
-### File Changes
