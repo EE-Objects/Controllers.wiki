@@ -74,7 +74,6 @@ Regardless of the domain of your Controller, every Route requires a single objec
 A very basic example would be:
 
 ```php
-<?php
 namespace EeObjects\Addon\Controllers\Extension\Routes;
 
 use EeObjects\Controllers\Extension\AbstractRoute;
