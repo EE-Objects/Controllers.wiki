@@ -1,6 +1,8 @@
 # About EE Objects Controllers
 
-The Controllers library allows ExpressionEngine developers to compartmentalize their Actions, Template Tags, and Control Panel methods, into objects instead of containing everything within a single file in a single class. When you use EE Objects Controllers, you're no longer up against indecipherable scrolling and searching for what you want to work on. Now, everything's compartmentalized and centralized. 
+The Controllers library allows ExpressionEngine developers to compartmentalize their Actions, Template Tags, Extensions, and Control Panel methods, into stand-alone objects instead of containing everything within a single file in a single class. 
+
+When you use EE Objects Controllers, you're no longer up against indecipherable scrolling and searching for what you want to work on. Now, everything's compartmentalized and centralized. 
 
 ## Getting Started
 
@@ -16,4 +18,19 @@ Add `ee-objects/controllers` as a requirement to your `composer.json`:
 
 ```bash
 $ composer require ee-objects/controllers
+```
+
+### Quick Start
+
+Every Controller object can be used by itself or alongside other Controller types.
+
+#### Extensions
+
+```php
+use EeObjects\Controllers\Extension;
+
+class Ee_objects_ext extends Extension
+{
+    protected $route_namespace = 'Namespace\For\Your\Controllers';
+}
 ```
