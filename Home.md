@@ -39,7 +39,7 @@ class Your_addon_ext extends Extension
 }
 ```
 
-#### Control Panel
+##### Control Panel
 
 ```php
 use EeObjects\Controllers\Cp;
@@ -50,7 +50,7 @@ class Your_addon_mcp extends Cp
 }
 ```
 
-#### Module (Template Tags / Actions)
+##### Module (Template Tags / Actions)
 
 ```php
 use EeObjects\Controllers\Module;
