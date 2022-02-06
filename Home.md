@@ -4,6 +4,8 @@ The Controllers library allows ExpressionEngine developers to compartmentalize t
 
 ## Getting Started
 
+To start using the `Controllers` library, you have to make a couple changes to your ExpressionEngine Addon.
+
 ### Requirements
 - ExpressionEngine >= 5.5
 - PHP >= 7.1
@@ -15,3 +17,5 @@ Add `ee-objects/controllers` as a requirement to your `composer.json`:
 ```bash
 $ composer require ee-objects/controllers
 ```
+
+### File Changes
