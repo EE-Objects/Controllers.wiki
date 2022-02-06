@@ -24,7 +24,11 @@ $ composer require ee-objects/controllers
 
 Every Controller object can be used by itself or alongside other Controller types.
 
-#### Extensions
+#### Update your ExpressionEngine Addon file(s)
+
+Depending on which portion of your Addon you want to setup as `Controllers`, you have to make a make a change. 
+
+##### Extensions
 
 ```php
 use EeObjects\Controllers\Extension;
