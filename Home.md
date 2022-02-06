@@ -28,6 +28,8 @@ Every Controller object can be used by itself or alongside other Controller type
 
 Depending on which portion of your Addon you want to setup as `Controllers`, you have to make a make a change. 
 
+> Note that every Controller requires the `route_namespace` property to let EeObjects know where your Routes are stored.
+
 ##### Extensions
 
 ```php
