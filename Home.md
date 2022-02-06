@@ -62,3 +62,28 @@ class Your_addon extends Module
     protected $route_namespace = 'Namespace\For\Your\Controllers';
 }
 ```
+
+#### Route Objects
+
+Regardless of the domain of your Controller, every Route requires a single object that follows a couple rules:
+
+1. Inherits from a base Route object
+2. Implements a `process` method
+3. It must be available at the namespace you set with the `route_namespace` property. 
+
+A very basic example would be:
+
+```php
+<?php
+namespace EeObjects\Addon\Controllers\Extension\Routes;
+
+use EeObjects\Controllers\Extension\AbstractRoute;
+
+class TemplatePostParse extends AbstractRoute
+{
+    public function process(string $final_template, bool $is_partial, $site_id, array $currentTemplateInfo): string
+    {
+        return $final_template;
+    }
+}
+```
