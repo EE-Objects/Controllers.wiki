@@ -21,6 +21,8 @@ Note that `$route_namespace` isn't directly one to one. EE Objects Controller do
 
 ### Create Route
 
+Note that your `process` method's signature should match up with the ExpressionEngine hooks passed parameters. 
+
 ```php
 namespace EeObjects\Addon\Controllers\Extension\Routes;
 
