@@ -4,8 +4,6 @@ Just like with Module and Control Panel routing, you have to extend your Express
 
 You'll also have to add a new property to your Extension called `$route_namespace` which is the namespace for route objects.
 
-> Note that `$route_namespace` isn't directly one to one. EE Objects Controller does some magic to keep things compartmentalized.  Using the below example, the namespace used to locate your Route objects would be `Namespace\For\Your\Controllers\Extensions\Routes`.
-
 ### Update Extension File
 
 ```php
@@ -16,6 +14,10 @@ class Your_addon_ext extends Extension
     protected $route_namespace = 'Namespace\For\Your\Controllers';
 }
 ```
+
+#### About `$route_namespace`
+
+Note that `$route_namespace` isn't directly one to one. EE Objects Controller does some magic to keep things compartmentalized.  Using the below example, the namespace used to locate your Route objects would be `Namespace\For\Your\Controllers\Extensions\Routes`.
 
 ### Create Route
 
