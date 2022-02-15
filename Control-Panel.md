@@ -53,3 +53,12 @@ class Index extends AbstractRoute
     }
 }
 ```
+
+You may have noticed that unlike traditional ExpressionEngine Control Panel methods, you don't return an array; you return an instance of your route instead. To generate output, the Router will take everything you setup within your object and pass that to ExpressionEngine. 
+
+#### Full Example
+
+
+ 
+## Helper Functionality
+
