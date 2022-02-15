@@ -124,3 +124,12 @@ protected $sidebar_data = [
 ```
 
 Note the `$active_sidebar` property can be used to specify a specific sidebar node as having an `active` state. Otherwise, that'll be determined through the `$route_path` property. 
+
+### Control Panel URL Helper
+
+To remove a considerable amount of keystrokes, you can use the `url(string $path, bool $with_base = true, array $query = [])` method. What this does is allow you to create Control Panel URLs using the short syntax of a Route as well as any URL. 
+
+### Breadcrumbs
+
+You apply breadcrumbs using either the `addBreadcrumb($url, $text)` or the `setBreadcrumbs(array $breadcrumbs = [])` method(s). Note that `setBreadcrumbs` will completely reset any previously set `breadcrumb` items.
+
