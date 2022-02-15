@@ -58,10 +58,29 @@ You may have noticed that unlike traditional ExpressionEngine Control Panel meth
 
 #### About `$route_path`
 
-
+The value MUST contain the `noun|/verb` your Route is accessed through. See the for more details. 
 
 #### Full Example
 
+```php
+namespace EeObjects\Addon\Controllers\Cp\Routes\ControllersExamples;
+
+use EeObjects\Controllers\Cp\AbstractRoute;
+
+class Cp extends AbstractRoute
+{
+    protected $route_path = 'controllers-examples/cp';
+
+    public function process($id = false): AbstractRoute
+    {
+        $this->setBody('test-route/my-action', []);
+        $this->setHeading('cp');
+
+        $this->addBreadcrumb($this->url('controllers-examples'), 'eo.cp.nav.controller.examples');
+        return $this;
+    }
+}
+```
 
  
 ## Helper Functionality
