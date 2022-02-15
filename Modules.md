@@ -11,7 +11,7 @@ You'll also have to add a new property to your Module called `$route_namespace` 
 ```php
 use EeObjects\Controllers\Module;
 
-class Your_addon_ext extends Module
+class Your_addon extends Module
 {
     protected $route_namespace = 'Namespace\For\Your\Controllers';
 }
