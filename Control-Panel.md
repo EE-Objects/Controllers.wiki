@@ -32,6 +32,10 @@ class Ee_objects_mcp extends Cp
 
 Note that `$route_namespace` isn't directly one to one. EE Objects Controller does some magic to keep things compartmentalized.  Using the below example, the namespace used to locate your Route objects would be `Namespace\For\Your\Controllers\Cp\Routes`.
 
+#### About `$module_name`
+
+This value should contain the internal value ExpressionEngine uses to classify your parent Addon.
+
 ### Create Control Panel Routes
 
 Unlike any other Controller Route, Control Panel routes require an addition to your ExpressionEngine Control Panel object. The idea is you tell ExpressionEngine to your object then the Router takes over. For example, in the above example, we define an `index` method and then route it internally. 
@@ -118,3 +122,5 @@ protected $sidebar_data = [
     ]
 ];
 ```
+
+Note the `$active_sidebar` property can be used to specify a specific sidebar node as having an `active` state. Otherwise, that'll be determined through the `$route_path` property. 
