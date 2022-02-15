@@ -85,3 +85,36 @@ class Cp extends AbstractRoute
  
 ## Helper Functionality
 
+### Sidebar Generator
+
+To automatically generate your sidebar, you'll need to add a property to your Route object called `$sidebar_data` that contains an array that outlines your sidebar. 
+
+```php
+protected $sidebar_data = [
+    'eo.cp.nav.controller.examples' => [
+        'path' => 'controllers-examples',
+        'list' => [
+            'cp' => 'controllers-examples/cp',
+            'module' => 'controllers-examples/mod',
+        ]
+    ],
+    'eo.cp.nav.forms' => [
+        'path' => '',
+        'list' => [
+            'eo.cp.nav.example' => 'forms/example'
+        ]
+    ],
+    'eo.cp.nav.members' => [
+        'path' => '',
+        'list' => [
+            'eo.cp.nav.example' => 'members'
+        ]
+    ],
+    'eo.cp.nav.entries' => [
+        'path' => '',
+        'list' => [
+            'eo.cp.nav.example' => 'entries'
+        ]
+    ]
+];
+```
