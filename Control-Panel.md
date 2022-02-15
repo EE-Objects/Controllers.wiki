@@ -5,7 +5,8 @@ Just like with Extension and Module routing, you have to extend your ExpressionE
 You'll also have to add a new property to your Control Panel object called `$route_namespace` which is the namespace for route objects.
 
 > Note the below example uses the `setRouteNamespace` method to set the `$route_namespace` property. 
-### Update Module File
+
+### Update Control Panel File
 
 ```php
 use EeObjects\Controllers\Cp;
