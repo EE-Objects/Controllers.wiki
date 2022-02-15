@@ -127,7 +127,7 @@ Note the `$active_sidebar` property can be used to specify a specific sidebar no
 
 ### URL Helper
 
-To remove a considerable amount of keystrokes, you can use the `url(string $path, bool $with_base = true, array $query = [])` method. What this does is allow you to create Control Panel URLs using the short syntax of a Route as well as any URL. 
+To remove a considerable amount of keystrokes, you can use the `url($path, $with_base, $query)` method. What this does is allow you to create Control Panel URLs using the short syntax of a Route as well as any URL. 
 
 ```php
 protected function url(string $path, bool $with_base = true, array $query = []): string
