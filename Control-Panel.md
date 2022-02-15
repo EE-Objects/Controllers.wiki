@@ -125,9 +125,14 @@ protected $sidebar_data = [
 
 Note the `$active_sidebar` property can be used to specify a specific sidebar node as having an `active` state. Otherwise, that'll be determined through the `$route_path` property. 
 
-### Control Panel URL Helper
+### URL Helper
 
 To remove a considerable amount of keystrokes, you can use the `url(string $path, bool $with_base = true, array $query = [])` method. What this does is allow you to create Control Panel URLs using the short syntax of a Route as well as any URL. 
+
+```php
+protected function url(string $path, bool $with_base = true, array $query = []): string
+```
+#### 
 
 ### Breadcrumbs
 
