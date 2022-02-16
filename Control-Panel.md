@@ -146,5 +146,9 @@ An array of key=>values you want to use for the query string on the URL.
 
 ### Breadcrumbs
 
-You apply breadcrumbs using either the `addBreadcrumb($url, $text)` or the `setBreadcrumbs(array $breadcrumbs = [])` method(s). Note that `setBreadcrumbs` will completely reset any previously set `breadcrumb` items.
+You apply breadcrumbs using either the `addBreadcrumb($url, $text)` or the `setBreadcrumbs(array $breadcrumbs = [])` method(s). Note that `setBreadcrumbs` will completely reset any previously compiled `breadcrumb` items.
 
+```php
+protected function setBreadcrumbs(array $breadcrumbs = []): AbstractRoute
+protected function addBreadcrumb(string $url, string $text): AbstractRoute
+```
