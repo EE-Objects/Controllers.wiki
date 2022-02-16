@@ -11,11 +11,11 @@ class Your_addon extends Module
 }
 ```
 
-would be Routed to `Namespace\For\Your\Controllers\Tag\Route\MyTemplateTag`. And this is the case for 90% of use-cases. Everything gets magically translated to the proper object. Again. Standard. Traditional. Nothing really fancy here. Basically:
+would be Routed to `Namespace\For\Your\Controllers\Tag\Routes\MyTemplateTag`. And this is the case for 90% of use-cases. Everything gets magically translated to the proper object. Again. Standard. Traditional. Nothing really fancy here. Basically:
 
 ```php
 if(!method_exists($method)) {
-   return Namespace\For\Your\Controllers\Tag\Route\MyTemplateTag->process();
+   return Namespace\For\Your\Controllers\Tag\Routes\MyTemplateTag->process();
 }
 ```
 
@@ -31,6 +31,6 @@ Unlike the above, where everything's really one to one, an ExpressionEngine Cont
 
 I made that up BTW but it's fairly accurate way to think of the routing. This allows for quite a few situations though:
 
-1. You have a "thing" ("/thing" routes to "Cp\Route\Thing")
-2. You have a thing you wanna do something with ("thing/create" routes to "Cp\Route\Thing\Create")
-3. You have a "thing", you declare what you wanna do with it, then you say which thing you want to use ("/thing/edit/12" routes to "Cp\Route\Thing\Edit", passing "12" as a parameter)
+1. You have a "thing" ("/thing" routes to "Cp\Routes\Thing")
+2. You have a thing you wanna do something with ("thing/create" routes to "Cp\Routes\Thing\Create")
+3. You have a "thing", you declare what you wanna do with it, then you say which thing you want to use ("/thing/edit/12" routes to "Cp\Routes\Thing\Edit", passing "12" as a parameter)
