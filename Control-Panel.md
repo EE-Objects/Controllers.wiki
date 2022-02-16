@@ -132,7 +132,17 @@ To remove a considerable amount of keystrokes, you can use the `url($path, $with
 ```php
 protected function url(string $path, bool $with_base = true, array $query = []): string
 ```
-#### 
+#### `$path` 
+
+Either the Router shortname for the route you want, or a full URL to the destination. 
+
+#### `$with_base`
+
+Boolean to compile the URL along with the `$base_url` property. If your link is to anything BUT a Route, you'll want this to be false. 
+
+#### `$query`
+
+An array of key=>values you want to use for the query string on the URL. 
 
 ### Breadcrumbs
 
