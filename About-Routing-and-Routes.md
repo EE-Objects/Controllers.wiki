@@ -9,11 +9,11 @@ class Your_addon extends Module
 }
 ```
 
-would be Routed to `Namespace\For\Your\Controllers\Tag\MyTemplateTag`. And this is the case for 90% of use-cases. Everything gets magically translated to the proper object. Again. Standard. Traditional. Nothing really fancy here. Basically:
+would be Routed to `Namespace\For\Your\Controllers\Tag\Route\MyTemplateTag`. And this is the case for 90% of use-cases. Everything gets magically translated to the proper object. Again. Standard. Traditional. Nothing really fancy here. Basically:
 
 ```php
 if(!method_exists($method)) {
-   return Namespace\For\Your\Controllers\Tag\MyTemplateTag->process();
+   return Namespace\For\Your\Controllers\Tag\Route\MyTemplateTag->process();
 }
 ```
 
@@ -21,3 +21,10 @@ But the Control Panel Router is different.
 
 ### Control Panel Routing
 
+Unlike the above, where everything's really one to one, an ExpressionEngine Control Panel is based around navigation. There can be multiple views. And multiple URL parameters. Which makes this much closer to an actual Controller paradigm than the other methods. 
+
+> One last word on setting up Routes for the Control Panel: you HAVE to have a dedicate `route()` method available to process the route. 
+
+#### Noun/Verb Routing
+
+The way this works is 
