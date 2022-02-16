@@ -36,6 +36,8 @@ Note that `$route_namespace` isn't directly one to one. EE Objects Controller do
 
 This value should contain the internal value ExpressionEngine uses to classify your parent Addon.
 
+> An extra special note about the use of `func_get_args()`: you should 100% keep doing that if you want Routing to be consistent. Basically, every declaration of a `route()` call should look like: `return $this->route('ROUTE_NAME', func_get_args());`
+
 ### Create Control Panel Routes
 
 Unlike any other Controller Route, Control Panel routes require an addition to your ExpressionEngine Control Panel object. The idea is you tell ExpressionEngine to your object then the Router takes over. For example, in the above example, we define an `index` method and then route it internally. 
