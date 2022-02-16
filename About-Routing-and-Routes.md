@@ -9,10 +9,15 @@ class Your_addon extends Module
 }
 ```
 
-would be Routed to `Namespace\For\Your\Controllers\Tag\MyTemplateTag`. And this is the case for 90% of use-cases. Everything gets magically translated to the proper object. Again. Standard. Traditional. Nothing really fancy here. 
+would be Routed to `Namespace\For\Your\Controllers\Tag\MyTemplateTag`. And this is the case for 90% of use-cases. Everything gets magically translated to the proper object. Again. Standard. Traditional. Nothing really fancy here. Basically:
+
+```php
+if(!method_exists($method)) {
+   return Namespace\For\Your\Controllers\Tag\MyTemplateTag->process();
+}
+```
 
 But the Control Panel Router is different. 
 
 ### Control Panel Routing
 
-fdsa
