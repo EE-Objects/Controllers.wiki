@@ -152,3 +152,11 @@ You apply breadcrumbs using either the `addBreadcrumb($url, $text)` or the `setB
 protected function setBreadcrumbs(array $breadcrumbs = []): AbstractRoute
 protected function addBreadcrumb(string $url, string $text): AbstractRoute
 ```
+
+### Body Content
+
+To output content within the ExpressionEngine Control Panel, you have to dictate both a view script to use and the variables to pass to it. 
+
+```php
+public function setBody(string $view, array $variables = []): AbstractRoute
+```
